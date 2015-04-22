@@ -35,7 +35,7 @@ $userAgent = new UserAgent('msnbot/2.0b (+http://search.msn.com/msnbot.htm)');
 $userAgent->getBrowserName(); // msnbot
 
 // use current user agent string
-$userAgent = new UserAgent($_SERVER['HTTP_USER_AGENT');
+$userAgent = new UserAgent($_SERVER['HTTP_USER_AGENT']);
 // which is equivalent to:
 $userAgent = new UserAgent();
 ```
@@ -58,4 +58,4 @@ $userAgent = new UserAgent(null, $parser);
 
 ## Contributing
 
-If you found a browser of operating system this library fails to recognize, feel free to submit an issue. Please provide the user agent string. And well, if you also want to provide the patch, that's even better.
+If you found a browser or operating system this library fails to recognize, feel free to submit an issue. Please provide the user agent string. And well, if you also want to provide the patch, that's even better.
