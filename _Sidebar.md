@@ -1,5 +1,5 @@
 ## Contents
 
-### The Components
+### The Components (1.x)
 
-* [UserAgent](UserAgent-Component)
+* [UserAgent](UserAgent-Component) (1.2+)
