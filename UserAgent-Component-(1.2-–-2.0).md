@@ -1,4 +1,6 @@
-Browser detection for PHP5. It uses a simple and fast algorithm to recognize major browsers.
+Browser detection for PHP. It uses a simple and fast algorithm to recognize major browsers.
+
+This component was part of this library in versions prior to 2.0. It is now deprecated in favor of the external [UserAgent](https://github.com/FlameCore/UserAgent) project.
 
 ## Why you should use it
 
@@ -17,10 +19,10 @@ use FlameCore\Webtools\UserAgent;
 $userAgent = new UserAgent();
 
 // Interrogate the user agent
-$userAgent->getBrowserName()      // firefox
-$userAgent->getBrowserVersion()   // 3.6
-$userAgent->getBrowserEngine()    // gecko
-$userAgent->getOperatingSystem()  // linux
+$userAgent->getBrowserName();      // firefox
+$userAgent->getBrowserVersion();   // 3.6
+$userAgent->getBrowserEngine();    // gecko
+$userAgent->getOperatingSystem();  // linux
 ```
 
 ## Advanced
